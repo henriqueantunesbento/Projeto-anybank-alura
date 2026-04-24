@@ -1,0 +1,9 @@
+.banner {
+  border-radius: 0.5rem;
+  background: var(--gradiente-azul);
+  padding: 3rem 2.5rem;
+
+
+  display: flex;
+  justify-content: space-between;
+}
